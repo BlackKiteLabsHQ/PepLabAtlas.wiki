@@ -8,7 +8,7 @@ This page is the full project README, retained as the canonical setup and operat
 
 An educational pharmacology and supportive nutrition reference application.
 
-![PeptideLab Atlas](docs/images/peplab-atlas.png)
+![PeptideLab Atlas](https://raw.githubusercontent.com/BlackKiteLabsHQ/PepLabAtlas/main/docs/images/peplab-atlas.png)
 
 ## Contents
 
@@ -22,21 +22,21 @@ An educational pharmacology and supportive nutrition reference application.
 - [Connect this application to Firebase](#connect-this-application-to-firebase)
 - [Build for production](#build-for-production)
 - [Deploy to shared web hosting over FTP](#deploy-to-shared-web-hosting-over-ftp)
-- [Platform-independent deployment security](docs/deployment-security.md)
+- [Platform-independent deployment security](Deployment-and-Security)
 - [Account deletion behaviour and verification](#account-deletion-behaviour-and-verification)
 - [Deploy Firestore security rules](#deploy-firestore-security-rules)
 - [Troubleshooting and security notes](#troubleshooting-and-security-notes)
 
 ## Project documentation
 
-- [Audit remediation record](docs/audit-remediation-2026-12.md)
-- [Evidence mapping and source traceability](docs/evidence-mapping-2026-12.md)
-- [Structured evidence data model](docs/structured-evidence-model-2026-12.md)
-- [Scientific content scope and review status](docs/scientific-content-review-2026-12.md)
-- [Deployment security policy](docs/deployment-security.md)
-- [Privacy and diagnostics](docs/privacy-diagnostics.md)
-- [Account deletion implementation and limitations](docs/account-deletion.md)
-- [Deployment configuration examples](deployment-examples/README.md)
+- [Audit remediation record](Audit-Remediation-2026-12)
+- [Evidence mapping and source traceability](Evidence-Mapping-2026-12)
+- [Structured evidence data model](Structured-Evidence-Model-2026-12)
+- [Scientific content scope and review status](Scientific-Content-Review-2026-12)
+- [Deployment security policy](Deployment-and-Security)
+- [Privacy and diagnostics](Privacy-and-Account-Management)
+- [Account deletion implementation and limitations](Account-Deletion)
+- [Deployment configuration examples](https://github.com/BlackKiteLabsHQ/PepLabAtlas/tree/main/deployment-examples)
 
 ## Security automation and maintenance
 
@@ -248,7 +248,7 @@ Do not upload `.env.local`, Firebase service-account files, source maps you do n
 
 For updates, repeat the build, ZIP, upload, and extraction steps. Upload the new files while preserving the correct directory structure. If the browser continues to show an old PWA build, close installed app windows and clear the site's cached data/service worker before retesting.
 
-Configure and verify HTTP security headers at the hosting layer. The application remains hosting-agnostic; see [Platform-independent deployment security](docs/deployment-security.md) for the baseline policy, Apache-compatible and Cloudflare Pages examples, HSTS conditions, and live verification commands. For a selected host, copy only its example into the root of the deployment output before packaging or publishing. Do not assume that a provider supports every directive.
+Configure and verify HTTP security headers at the hosting layer. The application remains hosting-agnostic; see [Platform-independent deployment security](Deployment-and-Security) for the baseline policy, Apache-compatible and Cloudflare Pages examples, HSTS conditions, and live verification commands. For a selected host, copy only its example into the root of the deployment output before packaging or publishing. Do not assume that a provider supports every directive.
 
 ## Account deletion behaviour and verification
 

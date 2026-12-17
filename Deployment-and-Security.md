@@ -102,10 +102,10 @@ header values.
 
 ## Deployment examples
 
-Examples are in [deployment-examples](../deployment-examples/):
+Examples are in [deployment-examples](https://github.com/BlackKiteLabsHQ/PepLabAtlas/tree/main/deployment-examples):
 
-- [Apache-compatible shared hosting](../deployment-examples/apache/.htaccess)
-- [Cloudflare Pages](../deployment-examples/cloudflare-pages/_headers)
+- [Apache-compatible shared hosting](https://github.com/BlackKiteLabsHQ/PepLabAtlas/blob/main/deployment-examples/apache/.htaccess)
+- [Cloudflare Pages](https://github.com/BlackKiteLabsHQ/PepLabAtlas/blob/main/deployment-examples/cloudflare-pages/_headers)
 
 For Hostinger, use the Apache-compatible example only if the selected plan
 supports the relevant `.htaccess` directives; verify the actual plan and server.
